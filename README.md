@@ -1,9 +1,12 @@
 # Sistema Académico Instituto - JDBC Login
 
-**Institución: ESFOT - Escuela de Formación de Tecnólogos
-**Materia: Programación Orientada a Objetos
-**Estudiante: Jhon León
-**Tema: Taller guiado: sistema académico con login (Java + JDBC + MySQL)
+**Institución:** ESFOT - Escuela de Formación de Tecnólogos
+
+**Materia:** Programación Orientada a Objetos
+
+**Estudiante:** Jhon León
+
+**Tema:** Taller guiado: sistema académico con login (Java + JDBC + MySQL)
 
 ## 📝 Descripción del Proyecto
 Aplicación de consola desarrollada en Java que permite la gestión de un sistema académico. Implementa autenticación por usuario y contraseña, autorización por perfiles (Estudiante y Profesor) y el registro/consulta de calificaciones en una base de datos MySQL.
